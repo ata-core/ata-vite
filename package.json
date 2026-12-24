@@ -1,6 +1,6 @@
 {
   "name": "ata-vite",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Vite plugin for ata-validator: schemas become validators and TypeScript types at build time, with no compiler in the bundle.",
   "type": "module",
   "main": "./src/index.js",
